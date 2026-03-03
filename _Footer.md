@@ -12,4 +12,11 @@ Wikipidea 20 questions hvor en algorithm finder en wikipidea side og spilleren s
 03/03/2026 - udarbejdning af funktions design
 
 I dag skal vi arbejde på at fremstillet et flowdiagram til de forskellige funktioner som vores chrome extension skal have.
+Vores funktioner er:
+Identificering af overskrift tekst elementer i html filer 
+Relaterer overskriften til billedet dertil 
+Scramble tekst 
+Erstatning af tekst i browser clienten  
+Indtag tekst input fra spilleren som svar 
+Giver hints ved forkert svar 
 
