@@ -8,3 +8,8 @@ til et alderede eksisterende spil.
 En ide kunne være et browser-baseret spil i form af en brower extension der bruger hjemmesider som et grundlag for minigames.
 Wikipidea 20 questions hvor en algorithm finder en wikipidea side og spilleren skal så spørge om hints indtil de kan finde siden.
 
+
+03/03/2026 - udarbejdning af funktions design
+
+I dag skal vi arbejde på at fremstillet et flowdiagram til de forskellige funktioner som vores chrome extension skal have.
+
