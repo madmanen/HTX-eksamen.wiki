@@ -20,3 +20,11 @@ Erstatning af tekst i browser clienten
 Indtag tekst input fra spilleren som svar 
 Giver hints ved forkert svar 
 
+07/04/2026 - programmering af background service worker
+I dag skal jeg arbejde med at lære og designe en background service worker der skal finde sidens url
+Jeg startede med at forsøge at udføre denne opgave i content scriptet, men opdagede store problemer, som jeg tror er skyld i at content scriptet ikke har de samme tilladelser og aktiverings betingelser som en background service worker.
+Jeg fik lavet et fundament for en background service worker via hjælp af ai, som jeg skal omprogrammerer og teste igennem næste gang
+
+28/04/2026
+I dag skal jeg færdiggøre vores background service worker, som vi skal bruge til at finde url'en af siden, så de rigtige title conditions kan bliver fundet, hvis jeg har tid vil jeg også arbejde med at få startet på vores title scramble function og måske for kigget på hvordan vi erstattede tekst på en hjemmeside i vores sidste projekt.
+
