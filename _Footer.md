@@ -27,4 +27,9 @@ Jeg fik lavet et fundament for en background service worker via hjælp af ai, so
 
 28/04/2026
 I dag skal jeg færdiggøre vores background service worker, som vi skal bruge til at finde url'en af siden, så de rigtige title conditions kan bliver fundet, hvis jeg har tid vil jeg også arbejde med at få startet på vores title scramble function og måske for kigget på hvordan vi erstattede tekst på en hjemmeside i vores sidste projekt.
+Jeg fik færdiggjordt background service workeren, og brugte noget tid til at finpusse content.js scriptet, så næste gang skal vi i gang med en helt masse bugfixing
+
+02/05/2026 
+I dag skal vi i gang med at bugfixe hele systemet.
+
 
