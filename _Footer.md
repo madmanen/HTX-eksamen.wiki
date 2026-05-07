@@ -31,5 +31,11 @@ Jeg fik færdiggjordt background service workeren, og brugte noget tid til at fi
 
 02/05/2026 
 I dag skal vi i gang med at bugfixe hele systemet.
+Jeg kom et stykke men opdagede store problemer med span nodes og datatransport mellem de forskellige scripts, jeg tviler på om vi kan nå det
+
+05/05/2026
+Jeg skal starte på min synopse i dag mens Laurids arbejder på at fikse data transport mellem popup.js og content.js
+Vi bliver ikke færdige, men har fået ekstra tid, så hvis vi arbejder hårdt kan vi nok godt nå det til på torsdag.
+
 
 
